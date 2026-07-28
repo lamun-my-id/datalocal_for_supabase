@@ -12,7 +12,7 @@ automatically synchronize every table.
 ```yaml
 dependencies:
   datalocal: ^2.0.0
-  datalocal_for_supabase: ^0.1.0-dev.1
+  datalocal_for_supabase: ^0.1.0
   supabase_flutter: ^2.16.0
 ```
 
@@ -96,7 +96,7 @@ Supabase Row Level Security remains the actual authorization boundary. A local
 cache is not an authorization system. Namespace or clear cached data during
 logout so one user cannot see another user's materialized view.
 
-## Scope of this prerelease
+## Current scope
 
 This release implements remote-to-local pull and Supabase Realtime
 reconciliation. It intentionally does not claim an offline outbound write

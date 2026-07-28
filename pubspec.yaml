@@ -1,6 +1,6 @@
 name: datalocal_for_supabase
 description: Supabase synchronization and local materialized views for DataLocal.
-version: 0.1.0-dev.1
+version: 0.1.0
 repository: https://github.com/lamun-my-id/datalocal_for_supabase
 
 environment:
